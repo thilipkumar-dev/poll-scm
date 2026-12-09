@@ -1,5 +1,5 @@
-print("Hello World")
+print("Hello Jenkins!")
 
-print("Welcome to Jenkins Poll SCM Project")
+print("This is my updated code.")
 
-print("This is my first automatic build")
+print("Testing automatic build using Poll SCM")
